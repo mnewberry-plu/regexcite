@@ -1,3 +1,3 @@
-function(x, split) {
+function(x, split){
   strsplit(x, split = split)[[1]]
 }
