@@ -27,5 +27,5 @@ load_all()
 str_split_one("a, b, c", pattern = ", ")
 usethis::create_from_github(
   "https://github.com/mnewberry-plu/regexcite.git",
-  destdir = "/Users/maggienewberry/Desktop/CompBioTeam/qPCR_package_dev/"
+  destdir = "/Users/maggienewberry/Desktop/CompBioTeam/qPCR_package_dev/",
 )
